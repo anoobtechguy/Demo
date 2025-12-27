@@ -93,4 +93,4 @@ Fully responsive UI
 🏁 Conclusion
 
 The Task Manager Web Application successfully meets all the requirements of a minor internship project.
-It demonstrates practical knowledge of frontend and backend development, authentication mechanisms, and task management workflows, making it a strong foundation for future full-stack projects.
+It demonstrates practical knowledge of frontend and backend development, authentication mechanisms, and task management workflows, making it a strong foundation for future full-stack project.
